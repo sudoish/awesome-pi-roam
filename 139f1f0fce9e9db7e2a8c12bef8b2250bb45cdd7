@@ -1,0 +1,16 @@
+CONTRIBUTING.md
+  h_8a472ace01776f 13-22
+README.md
+  h_8a472ace01776f 20-41,45-48,52-60,66-68,72,74,81-84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "139f1f0fce9e9db7e2a8c12bef8b2250bb45cdd7",
+  "prompts": {},
+  "humans": {
+    "h_8a472ace01776f": {
+      "author": "Thiago Pacheco <hi@sudoish.com>"
+    }
+  }
+}
